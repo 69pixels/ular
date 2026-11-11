@@ -1,0 +1,10 @@
+{
+  "name": "ular-local-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "check": "node --check home-v8/app.js && node --check home-v8/data.js && node --check home-v8/copy.js && node --check home-v8/map-dots.js"
+  }
+}
