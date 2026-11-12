@@ -263,7 +263,7 @@ function openRegion(id,{pin=false}={}){
   regionTabs.forEach(tab=>tab.setAttribute('aria-selected',String(tab.dataset.region===id)));
   $('#region-title').textContent=r.name;
   if(changed){
-    officeList.innerHTML=r.offices.map(office=>`<article class="office">${office.ular?`<div class="office-logo">${ularLogo}</div>`:office.logo?`<div class="office-logo">${logoMarkup(office.logo,office.name||'Логотип компании')}</div>`:office.name?`<strong class="office-name">${esc(office.name)}</strong>`:''}<p>${esc(office.address)}</p></article>`).join('');
+    officeList.innerHTML=r.offices.map(office=>`<article class="office">${office.ular?`<div class="office-logo">${ularLogo}</div>`:office.logo?`<div class="office-logo">${logoMarkup(office.logo,office.name||'Логотип компании')}</div>`:`<strong class="office-name">${esc(office.name||'')}</strong><span class="need-logo">нужен логотип</span>`}${office.caption?`<span class="office-caption">${esc(office.caption)}</span>`:''}<p>${esc(office.address)}</p></article>`).join('');
     officeList.scrollTop=0;
   }
   setActiveShape(r.shape);

@@ -208,29 +208,33 @@ divisions.forEach(d => d.brands.forEach(b => {if(panels[b.name])b.panel=panels[b
 
 /** Smaller logos for the address lists on the map. */
 const office = (file,vw) => svgLogo(file,vw,{cap:32,area:3000,maxW:190,box:32});
-const kostanayLogos = {
+/** Offices by city/village. Addresses come from the client's company table. `needLogo` marks a company without a logo yet. */
+const officeLogos = {
   tehnopark:office('tehnopark.svg',491),transtech:office('transtech.svg',357),seventh:office('seventh-way.svg',135),tobol:office('tobol.svg',253),
-  qaz:office('qazdefense.svg',410),kst:office('kst-recycling.svg',316),jaysan:office('jaysanstroy.svg',160),
+  allur:office('allur.svg',170),qaz:office('qazdefense.svg',410),kst:office('kst-recycling.svg',316),jaysan:office('jaysanstroy.svg',160),
+  rkz:office('rkz.svg',182),saran:office('saran-machinery.svg',159),aqbalyq:office('aqbalyq.svg',95),localfood:office('localfood.svg',158),
 };
 
 /** @type {Region[]} */
 export const regions = [
   {id:'kostanay',name:'Костанай',x:536,y:122,side:'left',offices:[
-    {name:'TEHNOPARK KZ',address:'Казахстан, Костанайская область, г. Костанай, зона Индустриальная, здание 24, почтовый индекс 110000',logo:kostanayLogos.tehnopark},
-    {name:'Транстех',address:'г.Костанай, зона Индустриальная, здание 24',logo:kostanayLogos.transtech},
-    {name:'Седьмой путь',address:'г.Костанай, зона Индустриальная, здание 24',logo:kostanayLogos.seventh},
-    {name:'Тобол',address:'Казахстан, 110000, Костанайская область,\nг. Костанай, зона Индустриальная, здание 24,\nпочтовый индекс 110000',logo:kostanayLogos.tobol},
-    {name:'',address:'Казахстан, Костанайская область, г. Костанай, ул. Карбышева, здание 133, почтовый индекс 110000'},
-    {name:'',address:'Костанай, Назарбаева, 180 Б'},
-    {name:'QazDefense',address:'г. Костанай, ул. Тəуелсіздік, 163',logo:kostanayLogos.qaz},
-    {name:'KST Recycling',address:'Казахстан, Костанайская область,\nг. Костанай, Промышленная зона Северная,\nздание 381, почтовый индекс 110000',logo:kostanayLogos.kst},
-    {name:'',address:'г.Костанай, Промышленная зона Северная, здание 381',logo:kostanayLogos.jaysan},
-    {name:'',address:'Республика Казахстан, Костанайская обл., Мендыкаринский р-н, с. Каменскуральское, ул. Имени Тлеуова Д.Д., строение 23, почтовый индекс 110000',logo:kostanayLogos.jaysan},
+    {name:'TEHNOPARK KZ',caption:'ТОО «TEHNOPARK KZ»',address:'Казахстан, Костанайская область, г. Костанай, зона Индустриальная, здание 24, почтовый индекс 110000',logo:officeLogos.tehnopark},
+    {name:'ТрансТех',caption:'ИП «ТрансТех»',address:'г. Костанай, зона Индустриальная, здание 24',logo:officeLogos.transtech},
+    {name:'Седьмой путь',caption:'ТОО «Седьмой путь»',address:'г. Костанай, зона Индустриальная, здание 24',logo:officeLogos.seventh},
+    {name:'ТЛК Тобол',caption:'ТОО «ТЛК ТОБОЛ»',address:'Казахстан, 110000,\nКостанайская область, г. Костанай, зона Индустриальная, здание 24, почтовый индекс 110000',logo:officeLogos.tobol},
+    {name:'Allur Auto Qostanay',caption:'ТОО «Allur Auto Qostanay»',address:'Казахстан, Костанайская область, г. Костанай, ул. Карбышева, здание 133, почтовый индекс 110000',logo:officeLogos.allur},
+    {name:'Allur Auto Tobol',caption:'ТОО «Allur Auto Tobol»',address:'Костанай, Назарбаева, 180 Б',logo:officeLogos.allur},
+    {name:'QazDefense',caption:'ТОО «QazDefense»',address:'г. Костанай, ул. Тәуелсіздік, 163',logo:officeLogos.qaz},
+    {name:'KST Recycling',caption:'ТОО «KST RECYCLING»',address:'Казахстан, Костанайская область, г. Костанай, Промышленная зона Северная, здание 381, почтовый индекс 110000',logo:officeLogos.kst},
+    {name:'ЖайсанСтрой',caption:'ТОО «ЖайсанСтрой»',address:'г. Костанай, Промышленная зона Северная, здание 381',logo:officeLogos.jaysan},
   ]},
-  {id:'rudny',name:'Рудный',x:516,y:172.5,side:'right',offices:[{name:'Рудненский кирпичный завод',address:text(3522),logo:office('rkz.svg',182)}]},
-  {id:'astana',name:'Астана',x:749,y:278.5,side:'right',offices:[{name:'ULAR',ular:true,address:'Республика Казахстан, г.Астана\nул. Сыганак, 60/4 Абу Даби Плаза блок А, офис 1403'}]},
-  {id:'saran',name:'Сарань',x:852,y:318.5,side:'right',offices:[{name:'',address:'Казахстан, Карагандинская область,\nг. Сарань, Промышленная зона Северная, строение 10, почтовый индекс 101200'}]},
-  {id:'koldi',name:'Кольди',x:950,y:579.5,side:'right',offices:[{name:'',address:'Республика Казахстан, Алматинская область, Енбекшиказахский район,\nс.о. Тексенсуский, с. Кольди, улица Т.Алимбетова, д.4 (РКА0201500040902737)'}]},
+  {id:'kamenskuralskoe',name:'Каменскуральское',x:556,y:140,side:'right',offices:[
+    {name:'S-Agro-Borovskoe',caption:'ТОО «S-Agro-Borovskoe»',address:'Республика Казахстан, Костанайская обл., Мендыкаринский р-н, с. Каменскуральское, ул. Имени Тлеуова Д.Д., строение 23, почтовый индекс 110000',logo:officeLogos.localfood},
+  ]},
+  {id:'rudny',name:'Рудный',x:516,y:172.5,side:'right',offices:[{name:'Рудненский кирпичный завод',caption:'ТОО «Рудненский кирпичный завод»',address:'Костанайская область г. Рудный, ул. Транспортная, 39',logo:officeLogos.rkz}]},
+  {id:'astana',name:'Астана',x:749,y:278.5,side:'right',offices:[{name:'ULAR',ular:true,address:'Республика Казахстан, г. Астана\nул. Сыганак, 60/4 Абу Даби Плаза блок А, офис 1403'}]},
+  {id:'saran',name:'Сарань',x:852,y:318.5,side:'right',offices:[{name:'Saran Machinery',caption:'ТОО «Saran Machinery»',address:'Казахстан, Карагандинская область, г. Сарань, Промышленная зона Северная, строение 10, почтовый индекс 101200',logo:officeLogos.saran}]},
+  {id:'koldi',name:'Кольди',x:950,y:579.5,side:'right',offices:[{name:'AQBALYQ KZ',caption:'ТОО «AQBALYQ KZ»',address:'Республика Казахстан, Алматинская область, Енбекшиказахский район, с.о. Тексенсуский, с. Кольди, улица Т. Алимбетова, д. 4 (РКА0201500040902737)',logo:officeLogos.aqbalyq}]},
 ];
 
 export const news = [
