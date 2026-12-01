@@ -118,7 +118,7 @@ html.panel-open,html.menu-open{overflow:hidden}
   .mission{display:block;padding:56px 16px}.mission-text{margin-top:32px;font-size:40px;line-height:1.1}
   /* values: stage with arrows and swipe */
   .values{height:702px}.values-stage{position:relative;height:702px}
-  .value-images,.value-image{inset:0}.value-image>img{object-position:50% 50%}.value-image:nth-child(1)>img{object-position:53% 50%}.value-image:nth-child(2)>img{object-position:25% 50%}.value-image:nth-child(3)>img{object-position:43% 50%}.value-image:nth-child(4)>img{object-position:43% 50%}
+  .value-images,.value-image{inset:0}.value-image>img{object-position:50% 50%}.value-image:nth-child(1)>img{object-position:53% 50%}.value-image:nth-child(2)>img{object-position:75% 50%}.value-image:nth-child(3)>img{object-position:43% 50%}.value-image:nth-child(4)>img{object-position:57% 50%}
   .values-blur{height:296px}.values-stage>.eyebrow{left:16px;top:16px}
   .value-descriptions{position:absolute;inset:0;pointer-events:none}.value-description{left:16px;right:16px;width:auto;bottom:80px;font-size:16px;line-height:1.2}.values-shade{background:linear-gradient(180deg,rgba(12,12,12,.55) 0,rgba(12,12,12,0) 240px),linear-gradient(180deg,transparent,rgba(12,12,12,.24))}
   .value-pager{display:flex;position:absolute;left:16px;right:16px;top:77px;justify-content:space-between;align-items:center;font-size:16px;line-height:1.2;z-index:2}
