@@ -85,7 +85,7 @@ html.panel-open,html.menu-open{overflow:hidden}
 .panel-benefit-title{font-weight:500;line-height:1.2!important;letter-spacing:-.02em;font-feature-settings:'ss02' 1;margin-bottom:calc(6 * var(--u))}
 .panel-actions{position:absolute;left:0;right:0;bottom:0;padding:calc(16 * var(--u)) calc(32 * var(--u)) calc(32 * var(--u));display:flex;justify-content:flex-end;background:#fff}
 .panel-site{font-size:calc(14 * var(--u));letter-spacing:.02em}
-.panel-dismiss{position:absolute;top:calc(32 * var(--u));right:calc(32 * var(--u));width:24px;height:24px;padding:0;border:0;background:none;z-index:2}.panel-dismiss img{width:24px;height:24px}
+.panel-dismiss{position:absolute;top:calc(32 * var(--u) - 8px);right:calc(32 * var(--u) - 8px);display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:#ececec;z-index:2;transition:background-color .2s}.panel-dismiss:hover{background:#e0e0e0}.panel-dismiss img{width:24px;height:24px}
 
 /* Map: chips with names next to the pins, honeycomb dots */
 .map-marker{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:calc(44 * var(--u));height:calc(44 * var(--u));background:transparent;border:0;border-radius:50%;padding:0;z-index:1}
@@ -118,7 +118,7 @@ html.panel-open,html.menu-open{overflow:hidden}
   .mission{display:block;padding:56px 16px}.mission-text{margin-top:32px;font-size:40px;line-height:1.1}
   /* values: stage with arrows and swipe */
   .values{height:702px}.values-stage{position:relative;height:702px}
-  .value-images,.value-image{inset:0}.value-image>img{object-position:50% 50%}.value-image:nth-child(1)>img{object-position:53% 50%}.value-image:nth-child(2)>img{object-position:25% 50%}.value-image:nth-child(3)>img{object-position:57% 50%}.value-image:nth-child(4)>img{object-position:57% 50%}
+  .value-images,.value-image{inset:0}.value-image>img{object-position:50% 50%}.value-image:nth-child(1)>img{object-position:53% 50%}.value-image:nth-child(2)>img{object-position:25% 50%}.value-image:nth-child(3)>img{object-position:43% 50%}.value-image:nth-child(4)>img{object-position:43% 50%}
   .values-blur{height:296px}.values-stage>.eyebrow{left:16px;top:16px}
   .value-descriptions{position:absolute;inset:0;pointer-events:none}.value-description{left:16px;right:16px;width:auto;bottom:80px;font-size:16px;line-height:1.2}.values-shade{background:linear-gradient(180deg,rgba(12,12,12,.55) 0,rgba(12,12,12,0) 240px),linear-gradient(180deg,transparent,rgba(12,12,12,.24))}
   .value-pager{display:flex;position:absolute;left:16px;right:16px;top:77px;justify-content:space-between;align-items:center;font-size:16px;line-height:1.2;z-index:2}
@@ -147,7 +147,7 @@ html.panel-open,html.menu-open{overflow:hidden}
   .panel-header{margin-bottom:0;padding-right:40px}.panel-logo .logo-stage{transform:scale(1.27);transform-origin:left top;top:0;margin:0}.panel-tagline{font-size:14px}
   .panel-stats{gap:12px;padding:16px}.panel-stat-value{font-size:22px}.panel-stat-label{font-size:12px}
   .panel-section p{font-size:14px}.panel-label{font-size:16px}.panel-benefit-title{letter-spacing:-.02em}
-  .panel-actions{padding:8px 32px 24px;justify-content:center}.panel-site{font-size:16px}.panel-dismiss{top:32px;right:16px}
+  .panel-actions{padding:8px 32px 24px;justify-content:center}.panel-site{font-size:16px}.panel-dismiss{top:24px;right:16px}
   /* news: swipe carousel */
   .news{padding:24px 16px 40px}.news-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:24px -16px 0;padding:0 16px;scroll-padding-inline:16px;scrollbar-width:none}.news-grid::-webkit-scrollbar{display:none}
   .news-card{flex:0 0 min(343px,calc(100vw - 32px));scroll-snap-align:start;min-height:112px;padding:12px 32px}.news-card h3{font-size:16px}.news-meta{font-size:16px}.mobile-only{display:inline}
